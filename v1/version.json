@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "sourceRepository": "https://github.com/suho-j/beginner-budget",
+  "sourceBranch": "guardian/budget-preview-v1",
+  "sourceCommit": "2b7d34ff84305fdfe679433bce127993861dffa0",
+  "builtAt": "2026-08-11T23:52:07.9482153Z",
+  "testCount": 67,
+  "environment": "preview",
+  "dataTables": [
+    "preview_budget_settings",
+    "preview_transactions"
+  ]
+}
