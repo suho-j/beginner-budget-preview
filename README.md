@@ -1,10 +1,8 @@
-# 처음 가계부 미리보기
+# beginner-budget-preview
 
-운영 사이트와 분리한 버전별 정적 배포 저장소입니다.
+각 버전은 격리된 개발 미리보기입니다.
 
-- V1 경로: `/v1/`
-- 소스 브랜치: `guardian/budget-preview-v1`
-- 소스 커밋: `2b7d34ff84305fdfe679433bce127993861dffa0`
-- 데이터: Supabase의 `preview_*` 복사본 테이블만 사용
-
-운영 반영은 사용자가 선택한 버전의 `version.json`에 기록된 소스 커밋을 기준으로 진행합니다.
+| version | public URL | source branch | source SHA | data tables |
+|---|---|---|---|---|
+| V1 | https://suho-j.github.io/beginner-budget-preview/v1/ | `guardian/budget-preview-v1` | `2b7d34ff84305fdfe679433bce127993861dffa0` | `preview_budget_settings`, `preview_transactions` |
+| V2 | https://suho-j.github.io/beginner-budget-preview/v2/ | `guardian/budget-preview-v2` | `7b55e2212771eb487d0c56ed79be9438c725a04c` | `preview_v2_budget_settings`, `preview_v2_transactions` |
